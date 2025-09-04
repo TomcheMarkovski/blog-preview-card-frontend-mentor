@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital@0;1&display=swap');
+
+:root{
+    --white: hsl(0, 0%, 100%);
+    --yellow: hsl(47, 88%, 63%);
+    --gray: hsl(0, 0%, 42%);
+    --dark-gray: hsl(0, 0%, 7%);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+body {
+    font-family: "Figtree", sans-serif;
+    background-color: var(--yellow);
+    height: 100vh;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.container {
+    max-width: 35rem; 
+    border: .2rem solid var(--dark-gray);
+    background-color: var(--white);
+    display: flex;
+    flex-direction: column;
+    padding: 1.7rem;
+    gap: 1.5rem;
+    border-radius: 2rem;
+    box-shadow: .8rem .8rem var(--dark-gray);
+    margin-bottom: 2rem;
+}
+
+
+
+.img-main {
+    max-width: 100%;
+    border-radius: 1rem;
+}
+
+.tag {
+    background-color: var(--yellow);
+    font-size: 1.6rem;
+    font-weight: bold;
+    width: fit-content;
+    padding: .5rem;
+}
+
+.date {
+    color: var(--dark-gray);
+    font-size: 1.6rem;
+}
+
+
+.heading {
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.text {
+    font-size: 1.6rem;
+    color: var(--gray);
+}
+
+.img-avatar {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.img-avatar img {
+    width: 3rem;
+    margin-right: 1rem;
+}
+
+.img-avatar p {
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.attribution {
+    font-size: 11px;
+    text-align: center;
+}
+
+.attribution a {
+    color: hsl(228, 45%, 44%);
+} 
+
+/* Media query */
+
+@media screen and (max-width: 375px) {
+    .container {
+        width: 350px;
+    }
+} 
+
+
+
